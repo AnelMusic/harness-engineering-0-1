@@ -1,0 +1,94 @@
+Meeting notes 05: Product roadmap and sequencing
+
+Attendees: leadership team, relevant team leads
+The team committed to shipping the Salesforce integration by the end of November. The
+meeting closed this item with a reminder to keep customers informed if timelines change.
+There was agreement that the topic needs an owner and a short written proposal rather
+than another open discussion. The group compared the figures with the same period last
+year and with the assumptions in the annual plan.
+
+Report export to PDF is the most requested feature with 214 votes on the feedback board.
+There was agreement that the topic needs an owner and a short written proposal rather
+than another open discussion. The group compared the figures with the same period last
+year and with the assumptions in the annual plan. The discussion that followed focused
+on what this means for the next two quarters and which teams are affected.
+
+The mobile app rewrite was moved from Q4 to Q2 next year to free capacity for
+integrations. The group compared the figures with the same period last year and with the
+assumptions in the annual plan. The meeting closed this item with a reminder to keep
+customers informed if timelines change. Several attendees asked for the underlying data
+to be shared in the team folder before the next meeting.
+
+Engineering capacity for Q4 is 46 engineer weeks after holidays and on call duty. The
+discussion that followed focused on what this means for the next two quarters and which
+teams are affected. It was noted that the numbers are preliminary and may change once
+the month end close is complete. Several attendees asked for the underlying data to be
+shared in the team folder before the next meeting.
+
+The integrations work is estimated at 18 engineer weeks, report performance at 9
+engineer weeks. The meeting closed this item with a reminder to keep customers informed
+if timelines change. There was agreement that the topic needs an owner and a short
+written proposal rather than another open discussion. Concerns were raised about the
+dependency on other teams whose priorities might shift during the quarter.
+
+Single sign-on for the starter plan was descoped after the pricing discussion. A follow
+up session was proposed to look at the details with the people closest to the work. The
+group compared the figures with the same period last year and with the assumptions in
+the annual plan. The discussion that followed focused on what this means for the next
+two quarters and which teams are affected.
+
+Design finished user testing for the new dashboard with 12 participants, 10 completed
+all tasks. Everyone agreed to revisit the item in four weeks with updated numbers and a
+clear recommendation. A follow up session was proposed to look at the details with the
+people closest to the work. The meeting closed this item with a reminder to keep
+customers informed if timelines change.
+
+Product wants a decision on the public API versioning policy before the integration
+ships. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. A follow up session was proposed to look at the
+details with the people closest to the work. The discussion that followed focused on
+what this means for the next two quarters and which teams are affected.
+
+A follow up session was proposed to look at the details with the people closest to the
+work. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. Concerns were raised about the
+dependency on other teams whose priorities might shift during the quarter.
+
+Everyone agreed to revisit the item in four weeks with updated numbers and a clear
+recommendation. It was noted that the numbers are preliminary and may change once the
+month end close is complete. Several attendees asked for the underlying data to be
+shared in the team folder before the next meeting. Some participants felt the current
+process is too manual and depends on a few people who already have little time.
+
+The discussion that followed focused on what this means for the next two quarters and
+which teams are affected. Everyone agreed to revisit the item in four weeks with updated
+numbers and a clear recommendation. Several attendees asked for the underlying data to
+be shared in the team folder before the next meeting. The meeting closed this item with
+a reminder to keep customers informed if timelines change.
+
+The meeting closed this item with a reminder to keep customers informed if timelines
+change. Everyone agreed to revisit the item in four weeks with updated numbers and a
+clear recommendation. Concerns were raised about the dependency on other teams whose
+priorities might shift during the quarter. It was noted that the numbers are preliminary
+and may change once the month end close is complete.
+
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. The group compared the figures with the
+same period last year and with the assumptions in the annual plan.
+
+The group compared the figures with the same period last year and with the assumptions
+in the annual plan. Several attendees asked for the underlying data to be shared in the
+team folder before the next meeting. It was noted that the numbers are preliminary and
+may change once the month end close is complete. Everyone agreed to revisit the item in
+four weeks with updated numbers and a clear recommendation.
+
+The group compared the figures with the same period last year and with the assumptions
+in the annual plan. Some participants felt the current process is too manual and depends
+on a few people who already have little time. Several attendees asked for the underlying
+data to be shared in the team folder before the next meeting. A follow up session was
+proposed to look at the details with the people closest to the work.
+
+Action items were recorded in the tracker. Next review in four weeks.

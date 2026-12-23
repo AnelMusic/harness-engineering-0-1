@@ -1,0 +1,94 @@
+Meeting notes 02: Infrastructure cost and cloud migration
+
+Attendees: leadership team, relevant team leads
+Monthly cloud spend reached 142,000 euros in September, 18 percent above the budget of
+120,000 euros. It was noted that the numbers are preliminary and may change once the
+month end close is complete. Several attendees asked for the underlying data to be
+shared in the team folder before the next meeting. The meeting closed this item with a
+reminder to keep customers informed if timelines change.
+
+The largest single item is the analytics cluster at 51,000 euros per month. Concerns
+were raised about the dependency on other teams whose priorities might shift during the
+quarter. Everyone agreed to revisit the item in four weeks with updated numbers and a
+clear recommendation. The group compared the figures with the same period last year and
+with the assumptions in the annual plan.
+
+Moving cold storage to the archive tier would save an estimated 9,500 euros per month.
+The group compared the figures with the same period last year and with the assumptions
+in the annual plan. The discussion that followed focused on what this means for the next
+two quarters and which teams are affected. There was agreement that the topic needs an
+owner and a short written proposal rather than another open discussion.
+
+The migration of the billing service to the new region is 60 percent complete. It was
+noted that the numbers are preliminary and may change once the month end close is
+complete. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. Several attendees asked for the underlying data to
+be shared in the team folder before the next meeting.
+
+Two of the eleven remaining services depend on a database version that reaches end of
+support in March. The discussion that followed focused on what this means for the next
+two quarters and which teams are affected. Some participants felt the current process is
+too manual and depends on a few people who already have little time. Everyone agreed to
+revisit the item in four weeks with updated numbers and a clear recommendation.
+
+Reserved instances cover only 34 percent of steady state compute, the target is 70
+percent. The group compared the figures with the same period last year and with the
+assumptions in the annual plan. It was noted that the numbers are preliminary and may
+change once the month end close is complete. Concerns were raised about the dependency
+on other teams whose priorities might shift during the quarter.
+
+The platform team estimates six engineer weeks to finish the migration. It was noted
+that the numbers are preliminary and may change once the month end close is complete.
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. The group compared the figures with the same period last year and with
+the assumptions in the annual plan.
+
+A failover test in August took 14 minutes, the agreed recovery time objective is 10
+minutes. Everyone agreed to revisit the item in four weeks with updated numbers and a
+clear recommendation. Concerns were raised about the dependency on other teams whose
+priorities might shift during the quarter. The meeting closed this item with a reminder
+to keep customers informed if timelines change.
+
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. Everyone agreed to revisit the item in four weeks with updated numbers
+and a clear recommendation. Some participants felt the current process is too manual and
+depends on a few people who already have little time. It was noted that the numbers are
+preliminary and may change once the month end close is complete.
+
+The meeting closed this item with a reminder to keep customers informed if timelines
+change. Several attendees asked for the underlying data to be shared in the team folder
+before the next meeting. Concerns were raised about the dependency on other teams whose
+priorities might shift during the quarter. It was noted that the numbers are preliminary
+and may change once the month end close is complete.
+
+The discussion that followed focused on what this means for the next two quarters and
+which teams are affected. It was noted that the numbers are preliminary and may change
+once the month end close is complete. Some participants felt the current process is too
+manual and depends on a few people who already have little time. A follow up session was
+proposed to look at the details with the people closest to the work.
+
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. A follow up session was proposed to
+look at the details with the people closest to the work.
+
+Some participants felt the current process is too manual and depends on a few people who
+already have little time. A follow up session was proposed to look at the details with
+the people closest to the work. The meeting closed this item with a reminder to keep
+customers informed if timelines change. Everyone agreed to revisit the item in four
+weeks with updated numbers and a clear recommendation.
+
+A follow up session was proposed to look at the details with the people closest to the
+work. The discussion that followed focused on what this means for the next two quarters
+and which teams are affected. The group compared the figures with the same period last
+year and with the assumptions in the annual plan. Several attendees asked for the
+underlying data to be shared in the team folder before the next meeting.
+
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. Everyone agreed to revisit the item in four weeks with updated numbers
+and a clear recommendation. There was agreement that the topic needs an owner and a
+short written proposal rather than another open discussion. A follow up session was
+proposed to look at the details with the people closest to the work.
+
+Action items were recorded in the tracker. Next review in four weeks.

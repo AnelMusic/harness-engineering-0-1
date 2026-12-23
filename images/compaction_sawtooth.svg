@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="-apple-system,Helvetica,Arial,sans-serif">
+<rect width="960" height="460" fill="#ffffff"/>
+<line x1="170" x2="920" y1="390.0" y2="390.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="160" y="394.0" font-size="13" fill="#666666" text-anchor="end">0%</text>
+<line x1="170" x2="920" y1="327.5" y2="327.5" stroke="#e5e5e5" stroke-width="1"/>
+<text x="160" y="331.5" font-size="13" fill="#666666" text-anchor="end">25%</text>
+<line x1="170" x2="920" y1="265.0" y2="265.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="160" y="269.0" font-size="13" fill="#666666" text-anchor="end">50%</text>
+<line x1="170" x2="920" y1="140.0" y2="140.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="160" y="137.0" font-size="12" font-weight="600" fill="#191919" text-anchor="end">compaction</text>
+<text x="160" y="151.0" font-size="12" font-weight="600" fill="#191919" text-anchor="end">trigger, 100%</text>
+<line x1="170" x2="920" y1="202.5" y2="202.5" stroke="#6a4ce2" stroke-width="2.2" stroke-dasharray="3 4"/>
+<text x="160" y="199.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">summarization</text>
+<text x="160" y="213.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">threshold, 75%</text>
+<line x1="348.57142857142856" x2="348.57142857142856" y1="80" y2="390" stroke="#f47230" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="348.57142857142856" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Compaction</text>
+<line x1="473.57142857142856" x2="473.57142857142856" y1="80" y2="390" stroke="#f47230" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="473.57142857142856" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Compaction</text>
+<line x1="714.6428571428571" x2="714.6428571428571" y1="80" y2="390" stroke="#f47230" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="714.6428571428571" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Compaction</text>
+<line x1="839.6428571428571" x2="839.6428571428571" y1="80" y2="390" stroke="#f47230" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="839.6428571428571" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Compaction</text>
+<line x1="553.9285714285714" x2="553.9285714285714" y1="62" y2="390" stroke="#6a4ce2" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="553.9285714285714" y="38" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Summarization</text>
+<text x="553.9285714285714" y="56" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">after compaction</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" points="170.0,390.0 348.6,140.0 348.6,315.0 473.6,140.0 473.6,252.5 553.9,140.0 553.9,180.0 553.9,365.0 714.6,140.0 714.6,315.0 839.6,140.0 839.6,252.5 920.0,140.0"/>
+<circle cx="348.57142857142856" cy="315.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="473.57142857142856" cy="252.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="553.9285714285714" cy="180.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="714.6428571428571" cy="315.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="839.6428571428571" cy="252.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="563.9285714285714" y="177.0" font-size="11" fill="#666666">compaction alone</text>
+<text x="563.9285714285714" y="191.0" font-size="11" fill="#666666">stays above it</text>
+<line x1="170" x2="920" y1="390" y2="390" stroke="#666666" stroke-width="1"/>
+<text x="170.0" y="410" font-size="13" fill="#666666" text-anchor="middle">0</text>
+<text x="348.57142857142856" y="410" font-size="13" fill="#666666" text-anchor="middle">50</text>
+<text x="527.1428571428571" y="410" font-size="13" fill="#666666" text-anchor="middle">100</text>
+<text x="705.7142857142857" y="410" font-size="13" fill="#666666" text-anchor="middle">150</text>
+<text x="884.2857142857143" y="410" font-size="13" fill="#666666" text-anchor="middle">200</text>
+<text x="545.0" y="436" font-size="14" fill="#191919" text-anchor="middle">Turns</text>
+<text transform="translate(28,240.0) rotate(-90)" font-size="14" fill="#191919" text-anchor="middle">Context size, share of the trigger</text>
+<text x="170" y="452" font-size="11" fill="#666666">Illustrative, not measured</text>
+</svg>

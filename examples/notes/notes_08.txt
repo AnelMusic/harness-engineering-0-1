@@ -1,0 +1,96 @@
+Meeting notes 08: Customer interview themes
+
+Attendees: leadership team, relevant team leads
+The research team interviewed 23 customers between July and September. Concerns were
+raised about the dependency on other teams whose priorities might shift during the
+quarter. It was noted that the numbers are preliminary and may change once the month end
+close is complete. There was agreement that the topic needs an owner and a short written
+proposal rather than another open discussion.
+
+Nineteen of the 23 interviewees mentioned slow reports as their biggest frustration. The
+meeting closed this item with a reminder to keep customers informed if timelines change.
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion.
+
+Eight interviewees build their own exports because the built-in export lacks custom
+columns. It was noted that the numbers are preliminary and may change once the month end
+close is complete. Everyone agreed to revisit the item in four weeks with updated
+numbers and a clear recommendation. The discussion that followed focused on what this
+means for the next two quarters and which teams are affected.
+
+Customers in logistics asked for alerts when a metric crosses a threshold, six of them
+independently. There was agreement that the topic needs an owner and a short written
+proposal rather than another open discussion. It was noted that the numbers are
+preliminary and may change once the month end close is complete. Some participants felt
+the current process is too manual and depends on a few people who already have little
+time.
+
+Several administrators described onboarding new team members as taking more than a week.
+The meeting closed this item with a reminder to keep customers informed if timelines
+change. The group compared the figures with the same period last year and with the
+assumptions in the annual plan. Concerns were raised about the dependency on other teams
+whose priorities might shift during the quarter.
+
+Four customers use a competitor in parallel for forecasting. There was agreement that
+the topic needs an owner and a short written proposal rather than another open
+discussion. Several attendees asked for the underlying data to be shared in the team
+folder before the next meeting. The meeting closed this item with a reminder to keep
+customers informed if timelines change.
+
+Interviewees rated support quality at 4.6 out of 5 on average. A follow up session was
+proposed to look at the details with the people closest to the work. Everyone agreed to
+revisit the item in four weeks with updated numbers and a clear recommendation. It was
+noted that the numbers are preliminary and may change once the month end close is
+complete.
+
+The research team recommends a dedicated discovery sprint on alerting in Q1. Several
+attendees asked for the underlying data to be shared in the team folder before the next
+meeting. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. The meeting closed this item with a reminder to
+keep customers informed if timelines change.
+
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. Everyone agreed to revisit the item in four weeks with updated numbers
+and a clear recommendation. There was agreement that the topic needs an owner and a
+short written proposal rather than another open discussion. The group compared the
+figures with the same period last year and with the assumptions in the annual plan.
+
+There was agreement that the topic needs an owner and a short written proposal rather
+than another open discussion. A follow up session was proposed to look at the details
+with the people closest to the work. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. Several attendees asked for the
+underlying data to be shared in the team folder before the next meeting.
+
+Some participants felt the current process is too manual and depends on a few people who
+already have little time. A follow up session was proposed to look at the details with
+the people closest to the work. Several attendees asked for the underlying data to be
+shared in the team folder before the next meeting. The discussion that followed focused
+on what this means for the next two quarters and which teams are affected.
+
+The group compared the figures with the same period last year and with the assumptions
+in the annual plan. The meeting closed this item with a reminder to keep customers
+informed if timelines change. There was agreement that the topic needs an owner and a
+short written proposal rather than another open discussion. A follow up session was
+proposed to look at the details with the people closest to the work.
+
+The meeting closed this item with a reminder to keep customers informed if timelines
+change. The discussion that followed focused on what this means for the next two
+quarters and which teams are affected. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. There was agreement that the topic
+needs an owner and a short written proposal rather than another open discussion.
+
+Some participants felt the current process is too manual and depends on a few people who
+already have little time. Everyone agreed to revisit the item in four weeks with updated
+numbers and a clear recommendation. The discussion that followed focused on what this
+means for the next two quarters and which teams are affected. The meeting closed this
+item with a reminder to keep customers informed if timelines change.
+
+Concerns were raised about the dependency on other teams whose priorities might shift
+during the quarter. Some participants felt the current process is too manual and depends
+on a few people who already have little time. The discussion that followed focused on
+what this means for the next two quarters and which teams are affected. There was
+agreement that the topic needs an owner and a short written proposal rather than another
+open discussion.
+
+Action items were recorded in the tracker. Next review in four weeks.

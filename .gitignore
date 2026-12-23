@@ -1,0 +1,94 @@
+# =========================
+# Python bytecode / cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# =========================
+# Packaging / build
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Testing / coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Type checking
+# =========================
+.mypy_cache/
+.pyre/
+.pytype/
+
+# =========================
+# Linting / formatting
+# =========================
+.ruff_cache/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+data/
+
+# =========================
+# IDE / editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Local config / secrets
+# =========================
+config.local.*
+secrets.*
+
+# Claude stuff
+tmpclaude-*
+nul
+
+.claude/settings.local.json
+
+# =========================
+# Local model files
+# =========================
+*.gguf

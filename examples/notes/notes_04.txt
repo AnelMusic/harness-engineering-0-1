@@ -1,0 +1,90 @@
+Meeting notes 04: Competitive landscape and pricing
+
+Attendees: leadership team, relevant team leads
+Our main competitor lowered its entry price to 29 euros per seat per month, ours is 35
+euros. The meeting closed this item with a reminder to keep customers informed if
+timelines change. The discussion that followed focused on what this means for the next
+two quarters and which teams are affected. Concerns were raised about the dependency on
+other teams whose priorities might shift during the quarter.
+
+Win rate against that competitor dropped from 48 percent in Q2 to 39 percent in Q3. A
+follow up session was proposed to look at the details with the people closest to the
+work. The discussion that followed focused on what this means for the next two quarters
+and which teams are affected. Concerns were raised about the dependency on other teams
+whose priorities might shift during the quarter.
+
+Deals lost on price alone account for 22 percent of all lost deals. Concerns were raised
+about the dependency on other teams whose priorities might shift during the quarter. The
+discussion that followed focused on what this means for the next two quarters and which
+teams are affected. Some participants felt the current process is too manual and depends
+on a few people who already have little time.
+
+A new open source alternative passed 12,000 stars on its public repository. Several
+attendees asked for the underlying data to be shared in the team folder before the next
+meeting. A follow up session was proposed to look at the details with the people closest
+to the work. The group compared the figures with the same period last year and with the
+assumptions in the annual plan.
+
+Sales proposes an annual prepay discount of 15 percent instead of the current 10
+percent. A follow up session was proposed to look at the details with the people closest
+to the work. The meeting closed this item with a reminder to keep customers informed if
+timelines change. Several attendees asked for the underlying data to be shared in the
+team folder before the next meeting.
+
+Pricing research shows that 63 percent of trial users never look at the pricing page
+before converting. Concerns were raised about the dependency on other teams whose
+priorities might shift during the quarter. The group compared the figures with the same
+period last year and with the assumptions in the annual plan. It was noted that the
+numbers are preliminary and may change once the month end close is complete.
+
+The enterprise tier is quoted at 58 euros per seat with a minimum of 50 seats. There was
+agreement that the topic needs an owner and a short written proposal rather than another
+open discussion. Some participants felt the current process is too manual and depends on
+a few people who already have little time. The meeting closed this item with a reminder
+to keep customers informed if timelines change.
+
+Marketing will run a pricing page experiment with three variants starting in November.
+The group compared the figures with the same period last year and with the assumptions
+in the annual plan. Some participants felt the current process is too manual and depends
+on a few people who already have little time. It was noted that the numbers are
+preliminary and may change once the month end close is complete.
+
+Some participants felt the current process is too manual and depends on a few people who
+already have little time. Several attendees asked for the underlying data to be shared
+in the team folder before the next meeting. A follow up session was proposed to look at
+the details with the people closest to the work. The meeting closed this item with a
+reminder to keep customers informed if timelines change.
+
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. Some participants felt the current process is too manual and depends
+on a few people who already have little time. The meeting closed this item with a
+reminder to keep customers informed if timelines change. A follow up session was
+proposed to look at the details with the people closest to the work.
+
+The meeting closed this item with a reminder to keep customers informed if timelines
+change. There was agreement that the topic needs an owner and a short written proposal
+rather than another open discussion. The discussion that followed focused on what this
+means for the next two quarters and which teams are affected. Concerns were raised about
+the dependency on other teams whose priorities might shift during the quarter.
+
+There was agreement that the topic needs an owner and a short written proposal rather
+than another open discussion. The discussion that followed focused on what this means
+for the next two quarters and which teams are affected. Some participants felt the
+current process is too manual and depends on a few people who already have little time.
+Everyone agreed to revisit the item in four weeks with updated numbers and a clear
+recommendation.
+
+Everyone agreed to revisit the item in four weeks with updated numbers and a clear
+recommendation. There was agreement that the topic needs an owner and a short written
+proposal rather than another open discussion. Some participants felt the current process
+is too manual and depends on a few people who already have little time. Several
+attendees asked for the underlying data to be shared in the team folder before the next
+meeting.
+
+Concerns were raised about the dependency on other teams whose priorities might shift
+during the quarter. The meeting closed this item with a reminder to keep customers
+informed if timelines change. It was noted that the numbers are preliminary and may
+change once the month end close is complete. The discussion that followed focused on
+what this means for the next two quarters and which teams are affected.
+
+Action items were recorded in the tracker. Next review in four weeks.

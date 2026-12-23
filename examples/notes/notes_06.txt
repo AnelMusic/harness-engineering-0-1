@@ -1,0 +1,94 @@
+Meeting notes 06: Security, certification and incidents
+
+Attendees: leadership team, relevant team leads
+The ISO 27001 audit is scheduled for the second week of February. Some participants felt
+the current process is too manual and depends on a few people who already have little
+time. The meeting closed this item with a reminder to keep customers informed if
+timelines change. The discussion that followed focused on what this means for the next
+two quarters and which teams are affected.
+
+Fourteen of the 93 controls still lack documented evidence. The meeting closed this item
+with a reminder to keep customers informed if timelines change. Everyone agreed to
+revisit the item in four weeks with updated numbers and a clear recommendation. Several
+attendees asked for the underlying data to be shared in the team folder before the next
+meeting.
+
+One security incident was recorded in Q3, a leaked test API key that was rotated within
+40 minutes. The meeting closed this item with a reminder to keep customers informed if
+timelines change. Several attendees asked for the underlying data to be shared in the
+team folder before the next meeting. Concerns were raised about the dependency on other
+teams whose priorities might shift during the quarter.
+
+No customer data was accessed during the incident according to the log review. Some
+participants felt the current process is too manual and depends on a few people who
+already have little time. Everyone agreed to revisit the item in four weeks with updated
+numbers and a clear recommendation. Concerns were raised about the dependency on other
+teams whose priorities might shift during the quarter.
+
+The penetration test found two medium and five low severity findings, all medium
+findings are fixed. Everyone agreed to revisit the item in four weeks with updated
+numbers and a clear recommendation. Several attendees asked for the underlying data to
+be shared in the team folder before the next meeting. The meeting closed this item with
+a reminder to keep customers informed if timelines change.
+
+Security training completion is at 81 percent, the target before the audit is 100
+percent. Some participants felt the current process is too manual and depends on a few
+people who already have little time. A follow up session was proposed to look at the
+details with the people closest to the work. Concerns were raised about the dependency
+on other teams whose priorities might shift during the quarter.
+
+Two enterprise prospects require SOC 2 Type II, which would take an estimated nine
+months. The group compared the figures with the same period last year and with the
+assumptions in the annual plan. The meeting closed this item with a reminder to keep
+customers informed if timelines change. Some participants felt the current process is
+too manual and depends on a few people who already have little time.
+
+The security budget request for next year is 240,000 euros including the audit fees. A
+follow up session was proposed to look at the details with the people closest to the
+work. The meeting closed this item with a reminder to keep customers informed if
+timelines change. Concerns were raised about the dependency on other teams whose
+priorities might shift during the quarter.
+
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. Several attendees asked for the underlying data to be shared in the team
+folder before the next meeting. There was agreement that the topic needs an owner and a
+short written proposal rather than another open discussion. Concerns were raised about
+the dependency on other teams whose priorities might shift during the quarter.
+
+A follow up session was proposed to look at the details with the people closest to the
+work. The meeting closed this item with a reminder to keep customers informed if
+timelines change. Some participants felt the current process is too manual and depends
+on a few people who already have little time. There was agreement that the topic needs
+an owner and a short written proposal rather than another open discussion.
+
+Concerns were raised about the dependency on other teams whose priorities might shift
+during the quarter. A follow up session was proposed to look at the details with the
+people closest to the work. Some participants felt the current process is too manual and
+depends on a few people who already have little time. Everyone agreed to revisit the
+item in four weeks with updated numbers and a clear recommendation.
+
+Several attendees asked for the underlying data to be shared in the team folder before
+the next meeting. The meeting closed this item with a reminder to keep customers
+informed if timelines change. It was noted that the numbers are preliminary and may
+change once the month end close is complete. The group compared the figures with the
+same period last year and with the assumptions in the annual plan.
+
+There was agreement that the topic needs an owner and a short written proposal rather
+than another open discussion. Some participants felt the current process is too manual
+and depends on a few people who already have little time. The meeting closed this item
+with a reminder to keep customers informed if timelines change. Several attendees asked
+for the underlying data to be shared in the team folder before the next meeting.
+
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. The meeting closed this item with a reminder to keep customers informed if
+timelines change. There was agreement that the topic needs an owner and a short written
+proposal rather than another open discussion. Some participants felt the current process
+is too manual and depends on a few people who already have little time.
+
+It was noted that the numbers are preliminary and may change once the month end close is
+complete. Some participants felt the current process is too manual and depends on a few
+people who already have little time. Everyone agreed to revisit the item in four weeks
+with updated numbers and a clear recommendation. Several attendees asked for the
+underlying data to be shared in the team folder before the next meeting.
+
+Action items were recorded in the tracker. Next review in four weeks.
