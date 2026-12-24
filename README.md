@@ -18,7 +18,7 @@ Most of what I learned came from the moments where an agent did something dumb a
 
 ## How to read this guide
 
-The guide is a chain of small Python scripts, thirteen so far. Each script is the previous one plus a single new ability and each chapter tells the story of that change, what hurt, what we added and what still hurts afterwards. You can read it front to back in an afternoon or jump to the chapter you need, because every script is complete on its own and runs without the others.
+The guide is a chain of small Python scripts, fourteen so far. Each script is the previous one plus a single new ability and each chapter tells the story of that change, what hurt, what we added and what still hurts afterwards. You can read it front to back in an afternoon or jump to the chapter you need, because every script is complete on its own and runs without the others.
 
 | Chapter | Script | What it adds | What still hurts |
 | --- | --- | --- | --- |
@@ -34,7 +34,8 @@ The guide is a chain of small Python scripts, thirteen so far. Each script is th
 | [10](chapters/10_chapter_10.md) | `10_skills_agent.py` | Skills that load on demand | One shared window for every subtask |
 | [11](chapters/11_chapter_11.md) | `11_subagents_agent.py` | Sub agents with a window of their own | Rules live inside tools and loop |
 | [12](chapters/12_chapter_12.md) | `12_hooks_agent.py` | Hooks on tool calls and on the end of a turn | A slow command blocks the whole loop |
-| [13](chapters/13_chapter_13.md) | `13_background_agent.py` | Asynchronous tool execution with background jobs | A huge result enters whole or is cut for good |
+| [13](chapters/13_chapter_13.md) | `13_background_agent.py` | Asynchronous tool execution with background jobs | Every change to a file sends the whole file again |
+| [14](chapters/14_chapter_14.md) | `14_edit_agent.py` | Surgical edits with a unique match and a diff | A huge result enters whole or is cut for good |
 
 Note that the same five parts reappear in every chapter. The model reasons, the loop keeps calling it, the tools act and report back, the context management decides what the model gets to see and the modes decide which tools are available. 
 
@@ -53,8 +54,8 @@ flowchart LR
 
 I will add the remaining chapters one by one. Next up are these two.
 
-- Chapter 14: Compaction at the door, a size budget for tool results before they enter the window
-- Chapter 15: Memory that outlives the session
+- Chapter 15: Compaction at the door, a size budget for tool results before they enter the window
+- Chapter 16: Memory that outlives the session
 
 ## Setup
 

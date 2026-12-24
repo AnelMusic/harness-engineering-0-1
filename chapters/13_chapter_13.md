@@ -236,5 +236,5 @@ Then nothing is left to do without pandas. The model calls `wait_for_job(job_2)`
 
 A lot is missing on purpose. A job dies with the process, the model cannot cancel it or peek at its output and the 180 second timeout still kills a long install.
 
-The agent can now work while it waits. But look at what a job hands back. A full test run or a build log is far too big for the window and the bash cap shrinks it the only way it knows, by cutting out the middle. The next chapter puts a door in front of the window that keeps results small without losing a byte.
+The agent can now work while it waits and most of that work is writing files. But every change to a file still means sending the whole file again, even when only one line changes. The next chapter teaches the agent to edit a file the way a human does.
 
