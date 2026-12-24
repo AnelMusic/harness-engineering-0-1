@@ -67,4 +67,4 @@ pip install -r requirements.txt
 python 1_simplest_assistant.py
 ```
 
-From chapter 5 on the agent runs shell commands through `bash`, so the guide assumes Linux or macOS. Every run happens inside the `agent_workspace` folder and the safety guards in chapter 5 are a baseline for local experiments, not a real sandbox.
+From chapter 5 on the agent runs shell commands through `bash`, so the guide assumes Linux or macOS. On Windows the scripts run unchanged inside WSL. Patching them for a native shell is straightforward too, swap the `bash -c` call in `run_bash` for PowerShell and adapt the blacklisted patterns. Every run happens inside the `agent_workspace` folder and the safety guards in chapter 5 are a baseline for local experiments, not a real sandbox.
