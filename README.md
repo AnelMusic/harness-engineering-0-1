@@ -40,8 +40,6 @@ The guide is a chain of small Python scripts, fifteen so far. Each script is the
 
 Note that the same five parts reappear in every chapter. The model reasons, the loop keeps calling it, the tools act and report back, the context management decides what the model gets to see and the modes decide which tools are available. 
 
-Each chapter grows one of these parts and leaves the others alone, so by the last chapter you can point at any line of the final script and say which part it belongs to.
-
 ```mermaid
 flowchart LR
     Loop -->|keeps calling| Model
@@ -50,6 +48,7 @@ flowchart LR
     Context -->|decides what it sees| Model
     Modes -->|decide which tools exist| Tools
 ```
+Each chapter grows one of these parts and leaves the others alone, so by the last chapter you can point at any line of the final script and say which part it belongs to.
 
 ## Coming soon
 
